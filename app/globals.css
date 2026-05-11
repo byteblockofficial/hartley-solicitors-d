@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #1A2B4A;
+  --color-primary-dark: #0F1C33;
+  --color-secondary: #8B6914;
+  --color-secondary-dark: #6B5010;
+  --color-surface: #F8F7F4;
+  --color-border: #E5E2DA;
+  --color-text: #1A2B4A;
+  --color-text-muted: #5A6A80;
+}
+
+html { scroll-behavior: smooth; }
+body { color: var(--color-text); background: #fff; }
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
